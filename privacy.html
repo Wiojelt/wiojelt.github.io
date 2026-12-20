@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e17">
+  <title>Privacy Policy — Wio TV</title>
+  <meta name="description" content="Privacy Policy for Wio TV (com.wio.tv), a personal M3U & Xtream media player for LG webOS Smart TVs.">
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --card: #121726;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #eef1f7;
+      --muted: #9aa4bc;
+      --accent: #7c6bff;
+      --accent-soft: rgba(124, 107, 255, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, rgba(124, 107, 255, 0.14), transparent 65%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: #c5bcff;
+      border: 1px solid rgba(124, 107, 255, 0.35);
+    }
+    .lang-nav {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-nav button {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lang-nav button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+    h2:first-of-type { margin-top: 18px; }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    a { color: #b7adff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .contact-box {
+      background: rgba(124, 107, 255, 0.08);
+      border: 1px solid rgba(124, 107, 255, 0.28);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 16px;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <span>Wio TV</span>
+        <span class="badge">com.wio.tv</span>
+      </div>
+      <div class="lang-nav" role="group" aria-label="Language">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button type="button" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </header>
+
+    <article id="policy-en" class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        Application: <strong>Wio TV</strong> (Package ID: <code>com.wio.tv</code>) · Developer: <strong>Wio</strong> · Effective Date: <strong>December 20, 2026</strong>
+      </div>
+      <p>
+        This Privacy Policy explains how <strong>Wio TV</strong> handles information when you use the Wio TV application on LG webOS Smart TVs and supported devices. Wio TV is designed with a privacy-first architecture: we do not require account registration, we do not run advertisements, and we do not sell or share user data.
+      </p>
+
+      <h2>1. Media Player Only — No Preloaded Content</h2>
+      <p>
+        Wio TV is strictly a personal media player (Bring-Your-Own-Content). The application does <strong>not</strong> include, host, distribute, or provide any preloaded TV channels, movies, series, or media streams. Users add and manage their own M3U/M3U8 playlists or Xtream Codes server credentials, and remain solely responsible for the content and legality of the playlists they load.
+      </p>
+
+      <h2>2. Information Stored Locally on Your Device</h2>
+      <p>To provide a seamless Smart TV viewing experience, Wio TV stores the following preferences strictly on your local device (browser / webOS local storage):</p>
+      <ul>
+        <li>User-added playlist URLs or Xtream connection details.</li>
+        <li>User profiles, favorite items, and local playback resume positions.</li>
+        <li>Playback and interface settings (language, aspect ratio, subtitle preferences, player clock overlay, parental control PIN, and DNS-over-HTTPS preference).</li>
+      </ul>
+      <p>None of your playlists, watch history, or parental PINs are uploaded to or sold by Wio.</p>
+
+      <h2>3. Anonymous Device Identifier</h2>
+      <p>
+        Wio TV generates a random, non-personal Device Identifier (for example, <code>WIO-XXXX-XXXX</code>) stored locally on your device. This identifier is used only for optional version update checks and supporter access verification. Wio TV does not collect your name, physical address, phone number, or payment card details.
+      </p>
+
+      <h2>4. Third-Party Media Servers &amp; Network Requests</h2>
+      <p>
+        When you configure your own M3U playlist or Xtream server, Wio TV connects directly to the server address you entered to fetch your playlist and play media streams. If you enable DNS-over-HTTPS (DoH) in Settings, DNS queries are resolved using your selected public DNS provider (such as Cloudflare, Google, AdGuard, or Quad9). Each third-party server or DNS provider operates under its own privacy policy.
+      </p>
+
+      <h2>5. No Advertising or Behavioral Tracking</h2>
+      <p>
+        Wio TV does not include third-party advertising networks, cross-app trackers, or behavioral profiling SDKs.
+      </p>
+
+      <h2>6. Children's Privacy &amp; Parental Controls</h2>
+      <p>
+        Wio TV does not knowingly collect personal data from children under 13 (or the applicable age of digital consent in your jurisdiction). The app includes a built-in 4-digit PIN Parental Control setting so families can restrict mature categories locally on the TV.
+      </p>
+
+      <h2>7. Data Retention &amp; Deletion</h2>
+      <p>
+        Because your settings, playlists, profiles, and watch history are stored locally on your TV, you have full control over them at any time. You can clear watch history, remove individual playlists, or reset all sources from <strong>Settings</strong> inside the app, or uninstall Wio TV from your LG webOS device to remove all local application data.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. The latest version will always be published at this URL with the updated effective date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <div class="contact-box">
+        <p style="margin:0;">
+          If you have any questions, privacy requests, or support inquiries regarding Wio TV, please contact us at:<br>
+          <strong>Email:</strong> <a href="mailto:info@wiojelt.art">info@wiojelt.art</a><br>
+          <strong>Website:</strong> <a href="https://wiojelt.github.io">https://wiojelt.github.io</a>
+        </p>
+      </div>
+    </article>
+
+    <article id="policy-tr" class="card hidden" lang="tr">
+      <h1>Gizlilik Politikası</h1>
+      <div class="meta">
+        Uygulama: <strong>Wio TV</strong> (Paket Kimliği: <code>com.wio.tv</code>) · Geliştirici: <strong>Wio</strong> · Yürürlük Tarihi: <strong>20 Aralık 2026</strong>
+      </div>
+      <p>
+        Bu Gizlilik Politikası, LG webOS Akıllı TV'lerde ve desteklenen cihazlarda <strong>Wio TV</strong> uygulamasını kullandığınızda verilerin nasıl işlendiğini açıklar. Wio TV gizlilik odaklı olarak tasarlanmıştır: hesap kaydı zorunluluğu yoktur, reklam gösterilmez ve kullanıcı verileri üçüncü taraflara satılmaz veya paylaşılmaz.
+      </p>
+
+      <h2>1. Yalnızca Medya Oynatıcı — Önceden Yüklü İçerik Yoktur</h2>
+      <p>
+        Wio TV yalnızca kişisel bir medya oynatıcıdır. Uygulama içinde önceden yüklü hiçbir TV kanalı, film, dizi veya medya yayını <strong>bulunmaz</strong>; uygulama herhangi bir içerik barındırmaz veya dağıtmaz. Kullanıcılar kendi M3U/M3U8 oynatma listelerini veya Xtream Codes sunucu bilgilerini kendileri ekler ve yükledikleri içeriklerin kullanım hakkından tamamen kendileri sorumludur.
+      </p>
+
+      <h2>2. Cihazınızda Yerel Olarak Saklanan Bilgiler</h2>
+      <p>Kesintisiz bir Akıllı TV deneyimi sunmak için aşağıdaki tercihler yalnızca cihazınızın yerel depolama alanında (localStorage) tutulur:</p>
+      <ul>
+        <li>Kullanıcının eklediği M3U oynatma listesi bağlantıları veya Xtream bağlantı bilgileri.</li>
+        <li>Yerel kullanıcı profilleri, favoriler ve izlemeye devam etme konumları.</li>
+        <li>Oynatma ve arayüz ayarları (dil, en-boy oranı, altyazı tercihleri, oynatıcı saat katmanı, ebeveyn kontrolü PIN kodu ve DNS-over-HTTPS tercihi).</li>
+      </ul>
+      <p>Oynatma listeleriniz, izleme geçmişiniz veya ebeveyn PIN kodunuz Wio sunucularına yüklenmez veya üçüncü taraflarla paylaşılmaz.</p>
+
+      <h2>3. Anonim Cihaz Kimliği</h2>
+      <p>
+        Wio TV, cihazınızda yerel olarak saklanan rastgele ve kişisel olmayan bir Cihaz Kimliği (örneğin <code>WIO-XXXX-XXXX</code>) oluşturur. Bu kimlik yalnızca isteğe bağlı sürüm güncelleme denetimleri ve destekçi erişim doğrulaması için kullanılır. Uygulama adınız, adresiniz, telefon numaranız veya ödeme kartı bilgileriniz gibi kişisel verileri toplamaz.
+      </p>
+
+      <h2>4. Üçüncü Taraf Medya Sunucuları ve Ağ İstekleri</h2>
+      <p>
+        Kendi M3U listenizi veya Xtream sunucunuzu eklediğinizde Wio TV, listenizi almak ve medya akışlarını oynatmak için doğrudan girdiğiniz sunucu adresine bağlanır. Ayarlar bölümünden DNS-over-HTTPS (DoH) özelliğini etkinleştirirseniz DNS sorguları seçtiğiniz genel DNS sağlayıcısı (Cloudflare, Google, AdGuard veya Quad9) üzerinden çözümlenir. Üçüncü taraf sunucular kendi gizlilik politikalarına tabidir.
+      </p>
+
+      <h2>5. Reklam veya Davranışsal Takip Yoktur</h2>
+      <p>
+        Wio TV içerisinde üçüncü taraf reklam ağları, uygulamalar arası takip araçları veya davranışsal profilleme SDK'ları bulunmaz.
+      </p>
+
+      <h2>6. Çocukların Gizliliği ve Ebeveyn Kontrolü</h2>
+      <p>
+        Wio TV çocuklardan bilerek kişisel veri toplamaz. Uygulama, ailelerin belirli kategorileri TV üzerinde yerel olarak kısıtlayabilmesi için yerleşik 4 haneli PIN tabanlı Ebeveyn Kontrolü özelliği sunar.
+      </p>
+
+      <h2>7. Veri Saklama ve Silme Hakları</h2>
+      <p>
+        Ayarlarınız, oynatma listeleriniz, profilleriniz ve izleme geçmişiniz yalnızca cihazınızda saklandığı için tam kontrol sizdedir. İstediğiniz zaman uygulama içindeki <strong>Ayarlar</strong> menüsünden izleme geçmişini temizleyebilir, kaynakları kaldırabilir veya tüm kaynakları sıfırlayabilir ya da Wio TV uygulamasını LG webOS cihazınızdan kaldırarak tüm yerel verileri silebilirsiniz.
+      </p>
+
+      <h2>8. Politika Değişiklikleri</h2>
+      <p>
+        Bu Gizlilik Politikası uygulama geliştirmeleri veya yasal gereklilikler doğrultusunda güncellenebilir. En güncel sürüm her zaman bu adreste yürürlük tarihiyle birlikte yayımlanır.
+      </p>
+
+      <h2>9. İletişim</h2>
+      <div class="contact-box">
+        <p style="margin:0;">
+          Wio TV ile ilgili her türlü soru, gizlilik talebi veya destek başvurusu için bize ulaşabilirsiniz:<br>
+          <strong>E-posta:</strong> <a href="mailto:info@wiojelt.art">info@wiojelt.art</a><br>
+          <strong>Web Sitesi:</strong> <a href="https://wiojelt.github.io">https://wiojelt.github.io</a>
+        </p>
+      </div>
+    </article>
+
+    <footer>
+      © 2026 Wio · <a href="mailto:info@wiojelt.art">info@wiojelt.art</a>
+    </footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      var en = document.getElementById('policy-en');
+      var tr = document.getElementById('policy-tr');
+      var bEn = document.getElementById('btn-en');
+      var bTr = document.getElementById('btn-tr');
+      if (lang === 'tr') {
+        en.classList.add('hidden');
+        tr.classList.remove('hidden');
+        bEn.classList.remove('active');
+        bTr.classList.add('active');
+        document.documentElement.lang = 'tr';
+      } else {
+        tr.classList.add('hidden');
+        en.classList.remove('hidden');
+        bTr.classList.remove('active');
+        bEn.classList.add('active');
+        document.documentElement.lang = 'en';
+      }
+    }
+    if ((navigator.language || '').toLowerCase().indexOf('tr') === 0) {
+      // Keep English as default for international LG reviewers unless ?lang=tr is specified
+      if (location.search.indexOf('lang=tr') !== -1) setLang('tr');
+    }
+  </script>
+</body>
+</html>
